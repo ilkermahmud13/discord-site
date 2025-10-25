@@ -3,7 +3,7 @@ const path = require("path");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const DISCORD_INVITE = process.env.DISCORD_INVITE || "https://discord.gg/your-invite";
+const DISCORD_INVITE = process.env.DISCORD_INVITE || "https://discord.gg/Uf5gZHDpFT";
 
 app.use(express.static(path.join(__dirname, "public")));
 
