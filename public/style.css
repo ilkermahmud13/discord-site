@@ -1,0 +1,56 @@
+/* Rainbow gradient animasyonu */
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.animate-gradient-x {
+  background: linear-gradient(270deg, #ff4d4d, #ffb84d, #4dff4d, #4d4dff, #b84dff, #ff4db8);
+  background-size: 600% 600%;
+  animation: gradient-x 15s ease infinite;
+}
+
+/* Video arka plan */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Genel font */
+body { font-family: 'Inter', sans-serif; }
+
+/* Ortadaki container (blur + rainbow gradient) */
+.content-container {
+  background: rgba(255,255,255,0.05); /* hafif transparan */
+  backdrop-filter: blur(15px);        /* blur efekti */
+  border-radius: 2rem;
+  padding: 2rem;
+  border: 2px solid rgba(255,255,255,0.2);
+  animation: gradient-x 15s ease infinite;
+}
+
+/* Kart hover efekti */
+.card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Buton hover efekti */
+.btn {
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
